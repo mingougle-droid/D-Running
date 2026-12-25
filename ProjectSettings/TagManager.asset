@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - ground
+  - cloud
+  - Gas
+  - Bable
+  - Slash
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 1366879885
+    locked: 0
+  - name: Cloud
+    uniqueID: 3860112125
+    locked: 0
+  - name: Player
+    uniqueID: 756793641
+    locked: 0
+  - name: UI
+    uniqueID: 3224045179
+    locked: 0
+  m_RenderingLayers:
+  - Default
