@@ -39,20 +39,14 @@ Unityで制作中の2Dアクションゲームです。ランモードと円軌�
 
 ## 特に見てほしいスクリプト
 
-C#スクリプトは [Assets/scripts/](Assets/scripts/) にあります。
+このゲーム特有の二重円軌道と、リスク・リターンの選択に関わる処理です。
 
 | スクリプト | 内容 |
 | --- | --- |
-| [PlayerMove.cs](Assets/scripts/PlayerMove.cs) | ランモードの移動・二段ジャンプ |
-| [PlayerAtack.cs](Assets/scripts/PlayerAtack.cs) | 斬撃の入力・発動 |
-| [RunData.cs](Assets/scripts/RunData.cs) | シーン間で共有するHP・スコア・倍率 |
-| [PlayerHP.cs](Assets/scripts/PlayerHP.cs) | ダメージ・HP表示・ゲームオーバー |
-| [RunModeTimer.cs](Assets/scripts/RunModeTimer.cs) | ランモードからシューティングモードへの遷移 |
-| [CircleMovements.cs](Assets/scripts/Shooting/CircleMovements.cs) | 円軌道上の移動・内外の切り替え |
-| [GasBlade.cs](Assets/scripts/Shooting/GasBlade.cs) / [GasBladeSpawner.cs](Assets/scripts/Shooting/GasBladeSpawner.cs) | ガスブレードの移動・生成 |
-| [MoonLightSpawner.cs](Assets/scripts/Shooting/MoonLightSpawner.cs) / [MoonLightScore.cs](Assets/scripts/Shooting/MoonLightScore.cs) | 月光の生成・取得と倍率加算 |
-| [ShootingModeTimer.cs](Assets/scripts/Shooting/ShootingModeTimer.cs) | シューティングモードからランモードへの遷移 |
-| [TitleManager.cs](Assets/scripts/Title/TitleManager.cs) / [ResultDisplay.cs](Assets/scripts/Title/ResultDisplay.cs) | ゲーム開始・結果表示 |
+| [CircleMovements.cs](Assets/scripts/Shooting/CircleMovements.cs) | 三角関数による円軌道上の座標計算・移動と、内円／外円の切り替え。 |
+| [MoonLightSpawner.cs](Assets/scripts/Shooting/MoonLightSpawner.cs) | 倍率を上げる月光を、設定した確率で内円・外円のどちらかにランダム出現させる処理。 |
+
+その他のスクリプトは [Assets/scripts/](Assets/scripts/) にあります。
 
 ## プロジェクト構成
 
